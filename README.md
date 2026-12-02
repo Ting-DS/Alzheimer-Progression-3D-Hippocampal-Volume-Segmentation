@@ -1,4 +1,4 @@
-# Automated Hippocampal Volume Quantification from 3D Brain MRI Using U-Net
+# Automated Hippocampal Volume Quantification from 3D Brain MRI Using U-Net Deep Learning
 
 ### Medical Image AI Segmentation for Alzheimer's Disease Progression Assessment
 
