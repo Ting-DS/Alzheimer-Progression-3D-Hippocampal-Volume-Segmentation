@@ -1,8 +1,6 @@
 # Automated Hippocampal Volume Quantification from 3D Brain MRI Using U-Net
 
-### Medical Image Segmentation for Alzheimer's Disease Progression Assessment
-
-**Ting Lu | Biomedical Data Science & Medical Imaging AI | 2024**
+### Medical Image AI Segmentation for Alzheimer's Disease Progression Assessment
 
 ![Python](https://img.shields.io/badge/Python-386DA8?style=flat-square)
 ![PyTorch](https://img.shields.io/badge/PyTorch-386DA8?style=flat-square)
@@ -70,10 +68,6 @@ The dataset consists of cropped T2-weighted brain MRI volumes and corresponding 
 - Anatomical structure and segmentation mask visualization.
 - Image intensity normalization and spatial padding.
 - Volume-level training, validation, and testing partition.
-
-<div align="center">
-  <img src="readme_img/mri.png" width="750">
-</div>
 
 ### Volumetric Visualization with 3D Slicer
 
@@ -241,6 +235,3 @@ The current model is designed for cropped hippocampal MRI volumes. External vali
 - [Orthanc DICOM Server](https://www.orthanc-server.com/).
 - [OHIF Medical Imaging Viewer](https://ohif.org/).
 
-This project was completed in 2024 using the
-[Udacity Medical Imaging AI Project Framework](https://github.com/udacity/nd320-c3-3d-imaging-starter).
-The recursive U-Net architecture is adapted from the DKFZ implementation.
