@@ -2,7 +2,7 @@
 
 ### Medical Image Segmentation for Alzheimer's Disease Progression Assessment
 
-**Ting Lu | Biomedical Data Science & Medical Imaging AI | 2024**
+**Biomedical Data Science & Medical Imaging AI
 
 ![Python](https://img.shields.io/badge/Python-386DA8?style=flat-square)
 ![PyTorch](https://img.shields.io/badge/PyTorch-386DA8?style=flat-square)
